@@ -3,9 +3,9 @@
 **Meeting Length:** 10 Minutes
 Daily task Process: 
  
- Logno: 
- Pronoy:
- Nazim:
- Rohan:
- Prince:
- Shuvo:
+*  Logno: 
+*  Pronoy:
+*  Nazim:
+*  Rohan:
+*  Prince:
+*  Shuvo:
